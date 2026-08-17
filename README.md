@@ -1,3 +1,5 @@
+
+
 # Explore Generative AI with Keras
 
 Presentation slides: [link](https://docs.google.com/presentation/d/1LCrqanpLeGvdc-tDOidAKEmeGCb5k9iatvUulB6I7Zs/edit#slide=id.p)
@@ -16,7 +18,7 @@ Material links:
     - [Stable diffusion paper](https://arxiv.org/abs/2112.10752)
 3. Image Prompt to Prompt Editing
     - [Presentation Colab](https://colab.research.google.com/drive/1m_QhOpTezk1mTVZFBtyyhP2vm9KmXLgS#scrollTo=7VzPrADCeVqw)
-    - [KerasCV promp to prompt github](https://github.com/miguelCalado/keras-cv)
+    - [KerasCV prompt to prompt github](https://github.com/miguelCalado/keras-cv)
     - [Prompt to prompt paper](https://arxiv.org/abs/2208.01626)
 3. Textual Inversion : Teach Stable Diffusion new concepts
     - [Presentation Colab](https://colab.research.google.com/drive/1bTScqIY7brerWjRGedD-BQ1TN_WVNTPV#scrollTo=h0qQr-tm-Wff)
